@@ -13,6 +13,7 @@
 | [04-plan-issledovaniya.md](04-plan-issledovaniya.md) | Пошаговый план: архивы, фонды, приоритеты |
 | [05-zhurnal-poiska.md](05-zhurnal-poiska.md) | Журнал поиска: что искали, что нашли, что не нашли |
 | [06-shablony-zaprosov.md](06-shablony-zaprosov.md) | Готовые тексты запросов в архивы, ЗАГС и театр |
+| [07-progon-za-kompom.md](07-progon-za-kompom.md) | **Начните отсюда.** Пошаговый прогон по базам за компьютером: то, что не смог сделать я |
 | [gedcom/family.ged](gedcom/family.ged) | GEDCOM 5.5.1 для импорта в MyHeritage / Geni / FamilySearch |
 
 ## Главное за одну минуту
